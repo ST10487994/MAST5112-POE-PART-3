@@ -1,3 +1,4 @@
+CHANGELOG
 Basic Menu App
 •	Created the Home Screen to show all dishes.
 •	Displays the total number of menu items.
